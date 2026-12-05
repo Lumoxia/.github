@@ -56,8 +56,10 @@ Before:
 After:
 
 ```
-- Thirteen languages on iPhone and iPad, fifteen on Android. Works offline, with no account, no ads and no tracking
+- Sixteen languages on iPhone and iPad, with Welsh arriving in the next update, and fifteen on Android, with Welsh coming soon. Works offline, with no account, no ads and no tracking
 ```
+
+(Revised after the owner ruling of 2026-12-05; the first design wording was "Thirteen languages on iPhone and iPad, fifteen on Android".)
 
 Why:
 
@@ -81,7 +83,7 @@ Why: C10 is supported by S2, S5, S6, S7 ("one optional, one-time purchase that o
 
 - C1: the "Coming soon" blockquote (line 26) and the header badge (line 10) are #4's. This design does not touch them and does not depend on their final wording (section 6).
 - C12: line 20 "about 4,500 years ago" is compatible with "more than 4,500 years ago" in both listings; no change.
-- C13: Welsh appears nowhere. No sentence refers to a future language.
+- C13: Welsh is counted for iOS (16) and marked as arriving in the next update, and named as coming soon for Android (owner ruling 2026-12-05, AC-3).
 
 ### Resulting section (when #4 has not landed; line 26 shown as it is today)
 
@@ -92,7 +94,7 @@ One of the oldest known board games, played in Mesopotamia about 4,500 years ago
 
 - Fifteen board designs, plus twenty-four festive boards that appear on their festival and stay
 - Play a friend on one device, or play the computer
-- Thirteen languages on iPhone and iPad, fifteen on Android. Works offline, with no account, no ads and no tracking
+- Sixteen languages on iPhone and iPad, with Welsh arriving in the next update, and fifteen on Android, with Welsh coming soon. Works offline, with no account, no ads and no tracking
 - Free to play. One optional, one-time purchase opens every board and stone colour, and everything also unlocks by playing
 
 > Coming soon to iPhone and iPad. It is not in the App Store yet.
@@ -102,9 +104,11 @@ The last line is replaced by #4's availability line; it is shown only so the res
 
 ## 3. The language decision and its consequence
 
-Decision (requirements D2, recommended option, used as instructed): name each platform, "Thirteen languages on iPhone and iPad, fifteen on Android".
+Decision (revised by the owner ruling of 2026-12-05, which supersedes the first D2 wording below): the app's supported languages are the source of truth, so the line reads "Sixteen languages on iPhone and iPad, with Welsh arriving in the next update, and fifteen on Android, with Welsh coming soon". The App Store listing (13 in the text, 14 codes, version 1.0.0) lags the app. Alternative: "Fifteen languages on iPhone and iPad and on Android, with Welsh coming soon to both" (states only what is shipped). The consequences below describe the earlier 13/15 wording and are kept as history.
 
-Consequences:
+Earlier decision (requirements D2 first wording): name each platform, "Thirteen languages on iPhone and iPad, fifteen on Android".
+
+Consequences (earlier wording):
 
 - True today on each platform and matches each store listing.
 - The line carries a built-in expiry: it becomes wrong the day an iOS update ships Japanese and Korean (iOS `main` already has them, S8). The re-verification step (section 4, V3) therefore runs again immediately before merge. If iOS has shipped 15 by then, the line collapses to "Fifteen languages."

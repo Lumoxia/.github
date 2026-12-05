@@ -50,10 +50,10 @@ Run right before T3 to T5, not reuse the requirements run. Record, for each, the
 - [ ] Replace this exact line:
   `- Nine languages. Works offline, with no account, no ads and no tracking`
   with:
-  `- Thirteen languages on iPhone and iPad, fifteen on Android. Works offline, with no account, no ads and no tracking`
-  (Use `- Fifteen languages. Works offline, ...` only if V3 found the iOS listing at 15.)
-- Satisfies: AC-2, AC-3, AC-5, AC-6, design bullet 3. Welsh is not mentioned or counted.
-- Verify: grep that `Nine languages` is absent; the new line names iPhone, iPad and Android; no "Welsh", "Cymraeg" or "sixteen" appears anywhere in the file. Cite V3, V4, V5 results.
+  `- Sixteen languages on iPhone and iPad, with Welsh arriving in the next update, and fifteen on Android, with Welsh coming soon. Works offline, with no account, no ads and no tracking`
+  (Revised by the owner ruling of 2026-12-05; the first wording was `Thirteen languages on iPhone and iPad, fifteen on Android`. Source of truth for iOS: the app's `CFBundleLocalizations` and language picker, not the App Store listing.)
+- Satisfies: AC-2, AC-3, AC-5, AC-6, design bullet 3. Welsh is counted for iOS and marked as not yet released.
+- Verify: grep that `Nine languages` and `Thirteen` are absent; the new line names iPhone, iPad and Android and says Welsh is coming. Cite V3, V4, V5 results.
 
 ### T5. Purchase bullet (claim C10)
 

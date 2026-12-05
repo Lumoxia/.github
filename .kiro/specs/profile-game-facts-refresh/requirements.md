@@ -21,8 +21,8 @@ Headline finding: **the profile and the live website both understate the apps.**
 ## 3. Acceptance criteria (EARS)
 
 - AC-1. WHEN the section states a board count, THE section SHALL use the value verified in section 5 (claim C2) for the shipped apps, and SHALL NOT say "eleven".
-- AC-2. WHEN the section states a language count, THE section SHALL use a value that is true for each platform it names, per decision D2, and SHALL NOT say "nine".
-- AC-3. WHERE the Welsh (cy) localisation is unmerged (iOS PR #102 open, lumoxia-web PR #28 open), THE section SHALL NOT mention Welsh, SHALL NOT count it, and SHALL NOT list it.
+- AC-2. WHEN the section states a language count, THE section SHALL use the iOS app's supported languages (`CFBundleLocalizations` and the language picker on iOS `main`, 16 including Welsh) for iPhone and iPad and the Android app's `locales_config.xml` (15) for Android, per decision D2 as revised by the owner ruling of 2026-12-05, and SHALL NOT say "nine".
+- AC-3. WHERE Welsh (cy) is in the iOS app but not in the App Store release, or not yet in the Android app, THE section SHALL count it for iOS, SHALL say plainly that it arrives in the next update (iPhone and iPad) or is coming soon (Android), and SHALL NOT imply a store release that does not exist.
 - AC-4. THE section SHALL mention the optional one-time purchase that opens every board and stone colour, and SHALL state that boards and colours also unlock by playing.
 - AC-5. WHILE the privacy policy states no accounts, no ads, no analytics and no tracking, THE section MAY keep "no account, no ads and no tracking"; IF the policy changes, THEN the claim SHALL be removed or rewritten.
 - AC-6. THE section SHALL name Android alongside iPhone and iPad wherever it names platforms.
@@ -66,7 +66,7 @@ Not checked: the installed binaries (only listings and `main` source); a native-
 | C10 | (absent) optional purchase | One optional, one-time purchase opens every board and stone colour; not a subscription; boards and colours also unlock free by playing; first five boards, festive boards and two stone styles free | S2, S5, S6, S7 | Missing; add (AC-4) |
 | C11 | (absent) Android | Android on Google Play, package `art.lumoxia.royalgameofur` | S7, S4 | Missing; add (AC-6) |
 | C12 | "One of the oldest known board games, played in Mesopotamia about 4,500 years ago. This version has new art and simple rules." (line 20) | "more than 4,500 years ago" in both listings; "about 4,500" is compatible | S6, S7 | True, no change needed |
-| C13 | Welsh | Not shipped anywhere; PRs open | S10 | Excluded (AC-3) |
+| C13 | Welsh | In iOS `main` (iOS #102 and web #28 merged); not in the App Store 1.0.0 release; no Android PR yet | S10 | Counted for iOS, marked "arriving in the next update" (AC-3, owner ruling 2026-12-05) |
 
 ## 6. Decisions
 
@@ -77,7 +77,7 @@ Each has a recommendation; the owner can overrule.
   - Alt A: "Thirty-nine boards". Shorter, but blends two different things (a ladder of 15 and festival boards).
   - Alt B: Keep "Eleven" to match the website. Rejected: false.
 - **D2. How to state the language count when platforms differ (13 on iOS, 15 on Android).**
-  - Recommended: name each platform: "Thirteen languages on iPhone and iPad, fifteen on Android". Every number is true at the date checked and matches each store listing. Re-verify at merge time, and if iOS ships Japanese and Korean, collapse to "Fifteen languages".
+  - SUPERSEDED by the owner ruling of 2026-12-05: the app's supported languages, not the App Store listing text, are the source of truth for iOS. Wording: "Sixteen languages on iPhone and iPad, with Welsh arriving in the next update, and fifteen on Android, with Welsh coming soon." The App Store listing (13 in the text, 14 codes, version 1.0.0) lags the app; Android has no Welsh PR or branch yet. Alternative if the owner prefers to state only what is shipped: "Fifteen languages on iPhone and iPad and on Android, with Welsh coming soon to both". Earlier text, kept as history: "Thirteen languages on iPhone and iPad, fifteen on Android".
   - Alt A: "Up to fifteen languages". Short and true, but vague.
   - Alt B: "Fifteen languages". True only for Android and iOS `main`, not for the shipped iOS 1.0.0. Rejected unless iOS has shipped by then.
   - Alt C: Drop the number and list nothing. Rejected: the issue asks to confirm the count.
