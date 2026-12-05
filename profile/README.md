@@ -7,7 +7,9 @@
 ### Ancient games, rebuilt as apps
 
 [![Website](https://img.shields.io/badge/lumoxia.art-c9922f?style=for-the-badge&logo=safari&logoColor=white)](https://lumoxia.art)
-![The Royal Game of Ur](https://img.shields.io/badge/The%20Royal%20Game%20of%20Ur-coming%20soon-5a3b22?style=for-the-badge&logo=apple&logoColor=white)
+
+<a href="https://apps.apple.com/us/app/royal-game-of-ur-world-ed/id6829337933"><img src="./badge-app-store.png" alt="Download The Royal Game of Ur on the App Store" height="40" /></a>
+<a href="https://play.google.com/store/apps/details?id=art.lumoxia.royalgameofur"><img src="./badge-google-play.png" alt="Get The Royal Game of Ur on Google Play" height="60" /></a>
 
 </div>
 
@@ -23,7 +25,7 @@ One of the oldest known board games, played in Mesopotamia about 4,500 years ago
 - Play a friend on one device, or play the computer
 - Nine languages. Works offline, with no account, no ads and no tracking
 
-> Coming soon to iPhone and iPad. It is not in the App Store yet.
+> Available now on [iPhone and iPad](https://apps.apple.com/us/app/royal-game-of-ur-world-ed/id6829337933) and [Android](https://play.google.com/store/apps/details?id=art.lumoxia.royalgameofur).
 
 ## Approach
 
