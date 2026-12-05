@@ -21,9 +21,10 @@ Lumoxia is an indie studio. The oldest games ever played are still good to play,
 
 One of the oldest known board games, played in Mesopotamia about 4,500 years ago. This version has new art and simple rules.
 
-- Eleven board designs, including one based on the original board in the British Museum
+- Fifteen board designs, plus twenty-four festive boards that appear on their festival and stay
 - Play a friend on one device, or play the computer
-- Nine languages. Works offline, with no account, no ads and no tracking
+- Thirteen languages on iPhone and iPad, fifteen on Android. Works offline, with no account, no ads and no tracking
+- Free to play. One optional, one-time purchase opens every board and stone colour, and everything also unlocks by playing
 
 > Available now on [iPhone and iPad](https://apps.apple.com/us/app/royal-game-of-ur-world-ed/id6829337933) and [Android](https://play.google.com/store/apps/details?id=art.lumoxia.royalgameofur).
 
