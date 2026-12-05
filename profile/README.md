@@ -8,8 +8,8 @@
 
 [![Website](https://img.shields.io/badge/lumoxia.art-c9922f?style=for-the-badge&logo=safari&logoColor=white)](https://lumoxia.art)
 
-<a href="https://apps.apple.com/us/app/royal-game-of-ur-world-ed/id6829337933"><img src="./badge-app-store.png" alt="Download The Royal Game of Ur on the App Store" height="40" align="middle" /></a>&nbsp;&nbsp;&nbsp;
-<a href="https://play.google.com/store/apps/details?id=art.lumoxia.royalgameofur"><img src="./badge-google-play.png" alt="Get The Royal Game of Ur on Google Play" height="40" align="middle" /></a>
+<a href="https://apps.apple.com/us/app/royal-game-of-ur-world-ed/id6829337933"><img src="./badge-app-store.png" alt="Download The Royal Game of Ur on the App Store" height="48" align="middle" /></a>
+<a href="https://play.google.com/store/apps/details?id=art.lumoxia.royalgameofur"><img src="./badge-google-play.png" alt="Get The Royal Game of Ur on Google Play" height="48" align="middle" /></a>
 
 </div>
 
