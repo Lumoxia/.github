@@ -23,8 +23,9 @@ One of the oldest known board games, played in Mesopotamia about 4,500 years ago
 
 - Fifteen board designs, plus twenty-four festive boards that appear on their festival and stay
 - Play a friend on one device, or play the computer
-- Sixteen languages on iPhone and iPad, with Welsh arriving in the next update, and fifteen on Android, with Welsh coming soon. Works offline, with no account, no ads and no tracking
-- Free to play. One optional, one-time purchase opens every board and stone colour, and everything also unlocks by playing
+- Sixteen languages on iPhone and iPad, with Welsh arriving soon, and fifteen on Android, with Welsh coming soon.
+- Works offline, with no account, no ads and no tracking
+- Free to play. One optional, one-time purchase opens every board and stone colour, and boards and colours also unlock by playing
 
 > Available now on [iPhone and iPad](https://apps.apple.com/us/app/royal-game-of-ur-world-ed/id6829337933) and [Android](https://play.google.com/store/apps/details?id=art.lumoxia.royalgameofur).
 

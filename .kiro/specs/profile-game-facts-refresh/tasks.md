@@ -16,7 +16,7 @@ Mark each box when done. Notation: Req = requirement or acceptance criterion; Cl
 
 ### T1. Preflight: branch state and anchors
 
-- [ ] Record the branch tip: `git -C /Users/giorsi/Development/kiro/lumoxia-dotgithub rev-parse HEAD` and `git -C ... status --short` (expect only `.kiro/` untracked, plus whatever #4 changed).
+- [ ] Record the branch tip: `git rev-parse HEAD` in the main checkout and `git -C ... status --short` (expect only `.kiro/` untracked, plus whatever #4 changed).
 - [ ] Confirm each anchor string below is present exactly once in `profile/README.md` (grep, case-sensitive):
   - `- Eleven board designs, including one based on the original board in the British Museum`
   - `- Play a friend on one device, or play the computer`
@@ -50,7 +50,7 @@ Run right before T3 to T5, not reuse the requirements run. Record, for each, the
 - [ ] Replace this exact line:
   `- Nine languages. Works offline, with no account, no ads and no tracking`
   with:
-  `- Sixteen languages on iPhone and iPad, with Welsh arriving in the next update, and fifteen on Android, with Welsh coming soon. Works offline, with no account, no ads and no tracking`
+  `- Sixteen languages on iPhone and iPad, with Welsh arriving soon, and fifteen on Android, with Welsh coming soon.` then `- Works offline, with no account, no ads and no tracking`
   (Revised by the owner ruling of 2026-12-05; the first wording was `Thirteen languages on iPhone and iPad, fifteen on Android`. Source of truth for iOS: the app's `CFBundleLocalizations` and language picker, not the App Store listing.)
 - Satisfies: AC-2, AC-3, AC-5, AC-6, design bullet 3. Welsh is counted for iOS and marked as not yet released.
 - Verify: grep that `Nine languages` and `Thirteen` are absent; the new line names iPhone, iPad and Android and says Welsh is coming. Cite V3, V4, V5 results.
@@ -58,7 +58,7 @@ Run right before T3 to T5, not reuse the requirements run. Record, for each, the
 ### T5. Purchase bullet (claim C10)
 
 - [ ] Insert a new line directly after the bullet from T4 (anchor on that text), before the blank line that precedes the blockquote or availability line:
-  `- Free to play. One optional, one-time purchase opens every board and stone colour, and everything also unlocks by playing`
+  `- Free to play. One optional, one-time purchase opens every board and stone colour, and boards and colours also unlock by playing`
 - Satisfies: AC-4, design bullet 4. The "Play a friend on one device, or play the computer" bullet stays untouched between the boards bullet and the languages bullet.
 - Verify: the section shows four bullets in this order: boards, play a friend, languages, purchase. The new line appears once. Cite V2.
 
