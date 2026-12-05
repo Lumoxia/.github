@@ -4,7 +4,7 @@ Spec phase 1 for [Lumoxia/.github#6](https://github.com/Lumoxia/.github/issues/6
 
 ## Introduction
 
-The Links section of `profile/README.md` (lines 40-44) lists three links: the website, Patreon and GitHub. The Royal Game of Ur has launched and lumoxia.art now carries more public pages. This change adds the music (owner's ruling: every store where it is available, for both albums, "Bronze and Hide" and the festive album "Gold Ribbon on Fir"), the four policy and help pages, and the Instagram and X pages (confirmed by the owner on 2026-12-05), while keeping the section short and in plain prose or a compact list.
+The Links section of `profile/README.md` (lines 40-44) lists three links: the website, Patreon and GitHub. The Royal Game of Ur has launched and lumoxia.art now carries more public pages. This change adds the music (owner's ruling: every store where it is available, for both albums, "Bronze and Hide" and the festive album "Gold Ribbons on Fir"), the four policy and help pages, and the Instagram and X pages (confirmed by the owner on 2026-12-05), while keeping the section short and in plain prose or a compact list.
 
 Voice: Lumoxia is a solo studio. No "we", "our" or "team", and no employer or job-title information. In marketing text the brand is written "Lumoxia.Art". Links are hyperlinks on descriptive text, not raw URLs.
 
@@ -41,24 +41,24 @@ Source for Bronze and Hide: the `#music` section of https://lumoxia.art (`index.
 | Bronze and Hide | YouTube | https://www.youtube.com/watch?v=C2Y9CObyl18&list=OLAK5uy_kZqkdtaxOQ-6__bOQfdZhl1vRiU-P_OhA | 200 | lumoxia.art `#music` |
 | Bronze and Hide | Tidal | https://tidal.com/album/573680338 | 200 | lumoxia.art `#music` |
 
-Gold Ribbon on Fir: lumoxia.art does not list it (the `#music` section, `index.html` and `assets/music/README.md` in Lumoxia/lumoxia-web name Bronze and Hide only; GitHub code search across the organisation found nothing). That mismatch is parked, not in scope for this issue. The store links below were located in a real browser on 2026-12-05 (nothing logged in, bought, saved or submitted), starting from the Spotify URL the owner supplied.
+Gold Ribbons on Fir: lumoxia.art does not list it (the `#music` section, `index.html` and `assets/music/README.md` in Lumoxia/lumoxia-web name Bronze and Hide only; GitHub code search across the organisation found nothing). That mismatch is parked, not in scope for this issue. The store links below were located in a real browser on 2026-12-05 (nothing logged in, bought, saved or submitted), starting from the Spotify URL the owner supplied.
 
 Reference album (Spotify page, read in the browser): "Gold Ribbons on Fir (From "The Royal Game of Ur World Edition" - Festive Tracks)", artist Giorgio Orsi, released 26 October 2026, 25 songs, 1 hr 13 min, label line "© / ℗ 2026 Lumoxia.art", first track "Gold Ribbons on Fir", last track "A Feast for the Crown". The UPC was not shown on any public page. A link is accepted only when the store's album page shows the same title, artist and the same 25 tracks in the same order.
 
 | Album | Store | URL | Status | How it was matched |
 |---|---|---|---|---|
-| Gold Ribbon on Fir | Apple Music | https://music.apple.com/us/album/gold-ribbons-on-fir-from-the-royal-game-of-ur/6827674541 | 200 | store search for artist and title, then the album page: same title, artist, 25 songs, same track order |
-| Gold Ribbon on Fir | Spotify | https://open.spotify.com/album/4wx38uN5KqVOQ8VumAmhCd | 200 | supplied by the owner; reference page, read in the browser |
-| Gold Ribbon on Fir | Amazon Music (UK store) | https://music.amazon.co.uk/albums/B0HPH1BXRP | 200 | search on music.amazon.co.uk, then the album page: same title, artist, 25 songs, same track order, 26 Oct 2026 |
-| Gold Ribbon on Fir | Deezer | https://www.deezer.com/en/album/1132172641 | 200 | search on deezer.com, then the album page: same title, artist, 25 tracks, same order, 26/10/2026 |
-| Gold Ribbon on Fir | YouTube | https://www.youtube.com/watch?v=t9_UGeoSsRg&list=OLAK5uy_lf7ggvxhI3i-ebv8onflwY9Ks-ANgxiC4 | 200 | YouTube search, the track video "Gold Ribbons on Fir" ("Provided to YouTube by Catapult Reservatory, LLC"), whose album link is this playlist titled as the album, "25 songs"; same pattern as the Bronze and Hide link on the site |
-| Gold Ribbon on Fir | Tidal | https://tidal.com/album/573680370 | 200 | Tidal search is behind a bot check (not attempted past it); instead opened the Bronze and Hide album page, followed its artist link (Giorgio Orsi) to the artist page, which lists both albums, and opened the festive album page; title and artist match, the track list includes the same tracks (for example "Under the Frozen Ridge"); track count and order were not read on this page |
+| Gold Ribbons on Fir | Apple Music | https://music.apple.com/us/album/gold-ribbons-on-fir-from-the-royal-game-of-ur/6827674541 | 200 | store search for artist and title, then the album page: same title, artist, 25 songs, same track order |
+| Gold Ribbons on Fir | Spotify | https://open.spotify.com/album/4wx38uN5KqVOQ8VumAmhCd | 200 | supplied by the owner; reference page, read in the browser |
+| Gold Ribbons on Fir | Amazon Music (UK store) | https://music.amazon.co.uk/albums/B0HPH1BXRP | 200 | search on music.amazon.co.uk, then the album page: same title, artist, 25 songs, same track order, 26 Oct 2026 |
+| Gold Ribbons on Fir | Deezer | https://www.deezer.com/en/album/1132172641 | 200 | search on deezer.com, then the album page: same title, artist, 25 tracks, same order, 26/10/2026 |
+| Gold Ribbons on Fir | YouTube | https://www.youtube.com/watch?v=t9_UGeoSsRg&list=OLAK5uy_lf7ggvxhI3i-ebv8onflwY9Ks-ANgxiC4 | 200 | YouTube search, the track video "Gold Ribbons on Fir" ("Provided to YouTube by Catapult Reservatory, LLC"), whose album link is this playlist titled as the album, "25 songs"; same pattern as the Bronze and Hide link on the site |
+| Gold Ribbons on Fir | Tidal | https://tidal.com/album/573680370 | 200 | Tidal search is behind a bot check (not attempted past it); instead opened the Bronze and Hide album page, followed its artist link (Giorgio Orsi) to the artist page, which lists both albums, and opened the festive album page; title and artist match, the track list includes the same tracks (for example "Under the Frozen Ridge"); track count and order were not read on this page |
 
 Tidal redirects to `https://tidal.com/album/gold-ribbons-on-fir-from-the-royal-game-of-ur-world-edition/573680370`; the short form follows the site's Bronze and Hide Tidal link style. No further store was searched or found beyond these six.
 
 ## User stories
 
-1. As a listener who finds the Lumoxia.Art GitHub organisation, I want to see both albums, Bronze and Hide and the festive Gold Ribbon on Fir, with a link for every store that carries them, so that I can hear the music on the service I already use.
+1. As a listener who finds the Lumoxia.Art GitHub organisation, I want to see both albums, Bronze and Hide and the festive Gold Ribbons on Fir, with a link for every store that carries them, so that I can hear the music on the service I already use.
 2. As a player or parent, I want links to the Privacy, Terms, Age Suitability and Support pages, so that I can check how the game treats my data and get help without searching the site.
 3. As a supporter, I want the Patreon link to stay, so that I can keep backing the studio.
 4. As a follower of Lumoxia.Art, I want links to its Instagram and X pages, so that I can follow news and new art there.
@@ -68,8 +68,8 @@ Tidal redirects to `https://tidal.com/album/gold-ribbons-on-fir-from-the-royal-g
 ## Acceptance criteria (EARS)
 
 1. WHEN the profile README is rendered THEN the Links section SHALL name the album Bronze and Hide and link every store the website lists for it (Apple Music, Spotify, Amazon Music, Deezer, YouTube, Tidal), using the URLs in the music table, which match lumoxia.art.
-1a. THE Links section SHALL name the festive album Gold Ribbon on Fir and link every store that carries it, using only URLs the owner has supplied and that return 200.
-1b. IF a store URL for Gold Ribbon on Fir has not been supplied or does not return 200, THEN the section SHALL NOT include an invented or guessed link for it; the change SHALL be held (or the album named without links only if the owner says so) and the owner asked (see Open questions).
+1a. THE Links section SHALL name the festive album Gold Ribbons on Fir and link every store that carries it, using only URLs the owner has supplied and that return 200.
+1b. IF a store URL for Gold Ribbons on Fir has not been supplied or does not return 200, THEN the section SHALL NOT include an invented or guessed link for it; the change SHALL be held (or the album named without links only if the owner says so) and the owner asked (see Open questions).
 1c. THE two albums SHALL be presented in the same layout, Bronze and Hide first, with stores in the same order for both.
 2. WHEN the profile README is rendered THEN the Links section SHALL contain hyperlinks to the Privacy, Terms of Service, Support and Age Suitability pages at the URLs in the table above.
 3. THE Links section SHALL keep the existing website, Patreon and GitHub links unchanged.
@@ -87,7 +87,7 @@ Tidal redirects to `https://tidal.com/album/gold-ribbons-on-fir-from-the-royal-g
 |---|---|---|---|
 | D1 | Format | Grouped list, one bullet per group. In the Music group, one line per album with its store links inline after the album name ("Bronze and Hide: Apple Music, Spotify, ..."); other groups one bullet each (about six bullets, scales to more stores without widening) | A compact markdown table, albums as rows and stores as columns (clear for 2 x 6 but heavy, breaks on narrow phones, and AC 8 says no table); one bullet per link (about 20 lines); one prose paragraph |
 | D2 | Grouping | Four groups: Studio (Website, GitHub), Music (one line per album), Social (Instagram, X, Patreon), The Royal Game of Ur (Support, Privacy, Terms, Age Suitability). The Music group is written as two bullets (one per album) | Two groups; one flat list; Patreon in its own "Support the studio" group |
-| D3 | Order | Studio, Music, Social, The Royal Game of Ur; Music: Bronze and Hide, then Gold Ribbon on Fir; stores in the site's order (Apple Music, Spotify, Amazon Music, Deezer, YouTube, Tidal) for both; inside Social: Instagram, X, Patreon; inside the game group: Support, Privacy, Terms, Age Suitability (most-used first) | Order as in the issue text; alphabetical stores; Spotify first |
+| D3 | Order | Studio, Music, Social, The Royal Game of Ur; Music: Bronze and Hide, then Gold Ribbons on Fir; stores in the site's order (Apple Music, Spotify, Amazon Music, Deezer, YouTube, Tidal) for both; inside Social: Instagram, X, Patreon; inside the game group: Support, Privacy, Terms, Age Suitability (most-used first) | Order as in the issue text; alphabetical stores; Spotify first |
 | D4 | Policy group label | "The Royal Game of Ur" (the pages live under `/royal-game-of-ur/`) | "Policies"; "Help and legal" |
 | D5 | Link text style | Bold descriptive text, matching the existing `**[text](url)**` pattern | Plain links |
 | D6 | Locale | Link the default English pages (no language prefix); the site handles language switching | Link per-language pages |
@@ -97,7 +97,7 @@ Tidal redirects to `https://tidal.com/album/gold-ribbons-on-fir-from-the-royal-g
 1. RESOLVED (owner, 2026-12-05): include both Instagram (`https://www.instagram.com/lumoxia.art/`) and X (`https://x.com/lumoxia_art`) in the Links section. They are not linked from lumoxia.art; the owner's instruction is the source.
 2. RESOLVED (owner): list every store, not only Spotify, and cover both albums. Store URLs are used exactly as the site publishes them (no `?si=` share parameters).
 3. RESOLVED by evidence (2026-12-05): the festive album is on all six stores. The six links are in the music table with status 200 and how each was matched. Remaining caveats: the UPC was not visible so identity rests on title, artist, track list and release date; the Tidal match did not read the full track list (see its row). Recommended: the owner glances at the Tidal link before merge. No store was found where the album is missing, and no further store was discovered.
-3a. RESOLVED by evidence: every store titles the album "Gold Ribbons on Fir" (plural) with the suffix `(From "The Royal Game of Ur World Edition") [Festive Tracks]`. The owner wrote "Gold Ribbon on Fir". Recommended: use the published title "Gold Ribbons on Fir" in the profile; the owner confirms. The requirement text elsewhere says "Gold Ribbon on Fir" as the owner's working name and should be read as this title.
+3a. RESOLVED by evidence: every store titles the album "Gold Ribbons on Fir" (plural) with the suffix `(From "The Royal Game of Ur World Edition") [Festive Tracks]`. The owner first wrote the singular "Gold Ribbon on Fir" (history only). The published title is the plural "Gold Ribbons on Fir", which the owner confirmed and which this spec and the profile use everywhere.
 3b. Amazon Music link is the UK store (`music.amazon.co.uk`), as the site uses it. Recommended: keep it identical to the site; revisit with the site if a regional-neutral link is chosen (site change, not this issue).
 4. Privacy and Support are not in the homepage footer, only on the policy pages. Is that intentional? Recommended: leave as is; link them anyway since all four pages are public and live.
 5. Should the pages be checked again just before merge? Recommended: yes; rerun the curl check on the final URLs and record status codes in the PR, and open Instagram and X once in a browser.
@@ -107,8 +107,8 @@ Tidal redirects to `https://tidal.com/album/gold-ribbons-on-fir-from-the-royal-g
 
 - Social accounts other than Instagram, X and Patreon.
 - Adding Instagram and X to lumoxia.art (Open question 6).
-- Albums other than Bronze and Hide and Gold Ribbon on Fir, and stores not carrying either.
-- The website not listing Gold Ribbon on Fir (parked mismatch): adding the festive album to the `#music` section of lumoxia.art is a separate change in Lumoxia/lumoxia-web.
+- Albums other than Bronze and Hide and Gold Ribbons on Fir, and stores not carrying either.
+- The website not listing Gold Ribbons on Fir (parked mismatch): adding the festive album to the `#music` section of lumoxia.art is a separate change in Lumoxia/lumoxia-web.
 - Editing any README section other than Links, including the badge "coming soon", the "Nine languages" line and "Coming soon to iPhone and iPad" note, even though the site now links the App Store and Google Play. These are separate issues.
 - Org avatar, social previews, `profile/mark.png`, and any change to lumoxia.art itself.
 - A design or tasks document (later phases).
