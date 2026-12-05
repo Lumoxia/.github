@@ -16,8 +16,8 @@ Legend: **[README]** = touches `profile/README.md`. Criteria IDs refer to the nu
 ## Tasks
 
 - [ ] **T1. Fetch the Google Play badge.** Criteria 1-3, 7, 10; design section 2.
-  - Download `https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png` to `profile/badge-google-play.png`, unchanged.
-  - Files: `profile/badge-google-play.png` (new).
+  - Download `https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png` to `profile/badge-google-play-v2.png`, unchanged.
+  - Files: `profile/badge-google-play-v2.png` (new).
   - Verify: `file` reports `PNG image data, 646 x 250`; `shasum -a 256` is `f72611e2df8e88204009fd896d05d5e8e83c77009c63943bbffa169559934849` (the file the live site uses). If Google's file has changed, compare with `lumoxia-web/assets/badges/google-play/en.png`, report the difference, and ask before committing a different artwork.
 
 - [ ] **T2. Fetch Apple's badge source and confirm it is the unmodified original.** Criteria 7, 10; design section 2.
@@ -27,12 +27,12 @@ Legend: **[README]** = touches `profile/README.md`. Criteria IDs refer to the nu
 
 - [ ] **T3. Rasterise Apple's badge to PNG.** Criteria 7, 10, 11; design section 2 ("Rasterising the Apple badge").
   - Render `black.svg` at 4x to 479 x 160 px, RGBA, transparent background, no crop, recolour or effects. Use a throwaway Swift script (NSImage plus ImageIO) kept outside the repo, because `rsvg-convert`, ImageMagick and Inkscape are not installed. Do not commit the script.
-  - Files: `profile/badge-app-store.png` (new).
+  - Files: `profile/badge-app-store-v2.png` (new).
   - Verify: `file` reports `PNG image data, 479 x 160` with an alpha channel; open the image and confirm it is the unmodified black badge with its grey outline and no white box on the transparent area.
   - Gate: design Open question 1 (owner accepts the rasterisation as "unmodified") was approved with the design. If the owner later rejects it, skip T3 and use the shields.io fallback in T5 (see "Fallback").
 
 - [ ] **T4. Commit the two assets.** Criteria 7, 14.
-  - `git add profile/badge-google-play.png profile/badge-app-store.png`, commit with `-F`.
+  - `git add profile/badge-google-play-v2.png profile/badge-app-store-v2.png`, commit with `-F`.
   - Files: the two PNGs only.
   - Verify: `git show --stat HEAD` lists exactly those two files. Record the commit id.
 
@@ -40,8 +40,8 @@ Legend: **[README]** = touches `profile/README.md`. Criteria IDs refer to the nu
   - Anchor: the single line beginning `![The Royal Game of Ur](https://img.shields.io/badge/The%20Royal%20Game%20of%20Ur-coming%20soon`. Replace that one line, and nothing else, with a blank line followed by:
 
     ```markdown
-    <a href="https://apps.apple.com/us/app/royal-game-of-ur-world-ed/id6829337933"><img src="./badge-app-store.png" alt="Download The Royal Game of Ur on the App Store" height="40" /></a>
-    <a href="https://play.google.com/store/apps/details?id=art.lumoxia.royalgameofur"><img src="./badge-google-play.png" alt="Get The Royal Game of Ur on Google Play" height="60" /></a>
+    <a href="https://apps.apple.com/us/app/royal-game-of-ur-world-ed/id6829337933"><img src="./badge-app-store-v2.png" alt="Download The Royal Game of Ur on the App Store" height="40" /></a>
+    <a href="https://play.google.com/store/apps/details?id=art.lumoxia.royalgameofur"><img src="./badge-google-play-v2.png" alt="Get The Royal Game of Ur on Google Play" height="60" /></a>
     ```
 
   - Leave the Website badge line (`[![Website](https://img.shields.io/badge/lumoxia.art-...`) directly above, the blank line and the closing `</div>` below it, unchanged.
@@ -67,8 +67,8 @@ Legend: **[README]** = touches `profile/README.md`. Criteria IDs refer to the nu
 
 - [ ] **T8. Static checks on the branch.** Criteria 1-5, 7, 8, 12-14.
   - Run on the branch HEAD after T7 (and again at the final HEAD if #5 or #6 land on top):
-    1. `file profile/badge-app-store.png profile/badge-google-play.png` (PNG, 479 x 160 alpha and 646 x 250).
-    2. `shasum -a 256 profile/badge-google-play.png` matches T1.
+    1. `file profile/badge-app-store-v2.png profile/badge-google-play-v2.png` (PNG, 479 x 160 alpha and 646 x 250).
+    2. `shasum -a 256 profile/badge-google-play-v2.png` matches T1.
     3. `grep -in "coming soon\|not in the app store" profile/README.md` is empty.
     4. Every `<img` in the README has `alt=""` with text, and every store `src` starts with `./`.
     5. `curl -sL -o /dev/null -w "%{http_code}\n"` on the Apple URL and on the Google URL; both 200 after redirects (both were 200 on 2026-12-05).
@@ -81,7 +81,7 @@ Legend: **[README]** = touches `profile/README.md`. Criteria IDs refer to the nu
   - Verify: screenshots saved with the commit id they were taken on. State if the browser was signed in.
 
 - [ ] **T10. After merge: logged-out check.** Criteria 3, 4; the issue's "done when".
-  - After the PR is merged by the owner (not by the integrator): open `https://github.com/Lumoxia` logged out; the badges render and no "coming soon" wording appears (`curl -sL https://github.com/Lumoxia | grep -ci "coming soon"` is 0); `curl -sIL https://raw.githubusercontent.com/Lumoxia/.github/main/profile/badge-app-store.png` and the Google file answer 200 with `content-type: image/png`; click both badges once.
+  - After the PR is merged by the owner (not by the integrator): open `https://github.com/Lumoxia` logged out; the badges render and no "coming soon" wording appears (`curl -sL https://github.com/Lumoxia | grep -ci "coming soon"` is 0); `curl -sIL https://raw.githubusercontent.com/Lumoxia/.github/main/profile/badge-app-store-v2.png` and the Google file answer 200 with `content-type: image/png`; click both badges once.
   - Verify: record results with the merge commit id on `main`. If the page is cached, wait and repeat before reporting a failure.
 
 ## Requirements coverage
@@ -115,3 +115,7 @@ Tasks T1-T4 and T8-T10 touch no README line. #5 (bullets under "The Royal Game o
 Everything listed as out of scope in `requirements.md`: the "Nine languages" claim, other sections' copy, "Lumoxia.Art" renaming outside the availability line, org avatar and logo, localised badges, and website changes.
 
 Not checked while writing this file: any of the commands above (nothing was run for this phase); GitHub's rendering of the two-badge row.
+
+## Later change (badge files renamed)
+
+After merge, the badge PNGs were cropped and padded for alignment (PR #8: 527 x 192 and 614 x 202, rendered at height 48) and then renamed to `profile/badge-app-store-v2.png` and `profile/badge-google-play-v2.png`, because GitHub's raw image cache kept serving the old bytes under the old names. The sizes and heights quoted above describe the first implementation.

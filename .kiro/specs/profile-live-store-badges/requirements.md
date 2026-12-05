@@ -102,7 +102,7 @@ Other specs (#5, #6) also edit this file. This issue touches only:
 
 Not touched: line 3 (logo), 5-7 (title and tagline), 16-24 (intro and feature list, including the "Nine languages" bullet), 28-34 (Approach), 36-38 (About), 40-44 (Links), 46-50 (footer).
 
-Other files added: the committed badge PNGs under `profile/` (names fixed in design, for example `profile/badge-app-store.png` and `profile/badge-google-play.png`). No other file is edited.
+Other files added: the committed badge PNGs under `profile/` (names fixed in design, for example `profile/badge-app-store-v2.png` and `profile/badge-google-play-v2.png`). No other file is edited.
 
 Merge hints for the integrator: this issue replaces line 10 and line 26 as whole lines, so a conflict is likely only if #5 or #6 also changes the header block or the blockquote. If another issue adds to the header (for example a Patreon or language badge), keep the order Website, App Store, Google Play.
 
