@@ -42,9 +42,11 @@ Giorgio Orsi is a computer scientist who has spent his career working on AI. He 
 
 ## Links
 
-- Website: **[lumoxia.art](https://lumoxia.art)**
-- Patreon: **[patreon.com/lumoxia_art](https://www.patreon.com/lumoxia_art)**
-- GitHub: **[github.com/Lumoxia](https://github.com/Lumoxia)**
+- **Studio:** [Website](https://lumoxia.art) · [GitHub](https://github.com/Lumoxia)
+- **Music, Bronze and Hide:** [Apple Music](https://music.apple.com/us/album/bronze-and-hide-from-the-royal-game-of-ur-world-edition/6827675162) · [Spotify](https://open.spotify.com/album/3591BC0EX4SsGEkS4cTac6) · [Amazon Music](https://music.amazon.co.uk/albums/B0HPHDCLP1) · [Deezer](https://www.deezer.com/en/album/1132172601) · [YouTube](https://www.youtube.com/watch?v=C2Y9CObyl18&list=OLAK5uy_kZqkdtaxOQ-6__bOQfdZhl1vRiU-P_OhA) · [Tidal](https://tidal.com/album/573680338)
+- **Music, Gold Ribbons on Fir (festive):** [Apple Music](https://music.apple.com/us/album/gold-ribbons-on-fir-from-the-royal-game-of-ur/6827674541) · [Spotify](https://open.spotify.com/album/4wx38uN5KqVOQ8VumAmhCd) · [Amazon Music](https://music.amazon.co.uk/albums/B0HPH1BXRP) · [Deezer](https://www.deezer.com/en/album/1132172641) · [YouTube](https://www.youtube.com/watch?v=t9_UGeoSsRg&list=OLAK5uy_lf7ggvxhI3i-ebv8onflwY9Ks-ANgxiC4) · [Tidal](https://tidal.com/album/573680370)
+- **Follow Lumoxia.Art:** [Instagram](https://www.instagram.com/lumoxia.art/) · [X](https://x.com/lumoxia_art) · [Patreon](https://www.patreon.com/lumoxia_art)
+- **The Royal Game of Ur:** [Support](https://lumoxia.art/royal-game-of-ur/support/) · [Privacy](https://lumoxia.art/royal-game-of-ur/privacy/) · [Terms of Service](https://lumoxia.art/royal-game-of-ur/terms/) · [Age Suitability](https://lumoxia.art/royal-game-of-ur/age-suitability/)
 
 <div align="center">
 
