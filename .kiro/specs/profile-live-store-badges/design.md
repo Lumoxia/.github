@@ -12,8 +12,8 @@ Two new binary files, two README edits, nothing else.
 
 | File to add | Source | How |
 |---|---|---|
-| `profile/badge-google-play.png` | `https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png` | Download, commit unchanged. 646 x 250 px PNG. Checked: byte-identical (sha256 `f72611e2...59934849`) to `lumoxia-web/assets/badges/google-play/en.png`, which the live site uses. |
-| `profile/badge-app-store.png` | Apple Marketing Tools, `https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us/download`, file `black.svg` | Apple ships only SVG. Checked: the toolbox zip (also with `?format=png`) holds four SVGs and no PNG, and the older `tools.applemediaservices.com` endpoint also answers `image/svg+xml`. `black.svg` is byte-identical to `lumoxia-web/assets/badges/app-store/en.svg`. So the PNG is a straight rasterisation of that file, see below. |
+| `profile/badge-google-play-v2.png` | `https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png` | Download, commit unchanged. 646 x 250 px PNG. Checked: byte-identical (sha256 `f72611e2...59934849`) to `lumoxia-web/assets/badges/google-play/en.png`, which the live site uses. |
+| `profile/badge-app-store-v2.png` | Apple Marketing Tools, `https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us/download`, file `black.svg` | Apple ships only SVG. Checked: the toolbox zip (also with `?format=png`) holds four SVGs and no PNG, and the older `tools.applemediaservices.com` endpoint also answers `image/svg+xml`. `black.svg` is byte-identical to `lumoxia-web/assets/badges/app-store/en.svg`. So the PNG is a straight rasterisation of that file, see below. |
 
 What `lumoxia-web` already commits under `assets/badges/` (read from the local repo): `app-store/<code>.svg` (Apple's files as distributed, 13 languages, English fallback for Arabic and Hindi), `google-play/<code>.png` (15 languages), and a `README.md` of source URLs, fetch dates and rules. The profile reuses only the two `en` files; it does not copy the other languages or the README.
 
@@ -49,8 +49,8 @@ After (line 10 becomes the blank line plus two lines below; line 9, the Website 
 
 ```markdown
 
-<a href="https://apps.apple.com/us/app/royal-game-of-ur-world-ed/id6829337933"><img src="./badge-app-store.png" alt="Download The Royal Game of Ur on the App Store" height="40" /></a>
-<a href="https://play.google.com/store/apps/details?id=art.lumoxia.royalgameofur"><img src="./badge-google-play.png" alt="Get The Royal Game of Ur on Google Play" height="60" /></a>
+<a href="https://apps.apple.com/us/app/royal-game-of-ur-world-ed/id6829337933"><img src="./badge-app-store-v2.png" alt="Download The Royal Game of Ur on the App Store" height="40" /></a>
+<a href="https://play.google.com/store/apps/details?id=art.lumoxia.royalgameofur"><img src="./badge-google-play-v2.png" alt="Get The Royal Game of Ur on Google Play" height="60" /></a>
 ```
 
 Notes on the markup:
@@ -101,8 +101,8 @@ Notes: names iPhone, iPad and Android (criterion 6); links sit on descriptive te
 
 Before the PR, on the branch:
 
-1. `file profile/badge-app-store.png profile/badge-google-play.png` shows PNG, 479 x 160 (alpha) and 646 x 250.
-2. `shasum -a 256 profile/badge-google-play.png` equals `f72611e2df8e88204009fd896d05d5e8e83c77009c63943bbffa169559934849`.
+1. `file profile/badge-app-store-v2.png profile/badge-google-play-v2.png` shows PNG, 479 x 160 (alpha) and 646 x 250.
+2. `shasum -a 256 profile/badge-google-play-v2.png` equals `f72611e2df8e88204009fd896d05d5e8e83c77009c63943bbffa169559934849`.
 3. `grep -in "coming soon\|not in the app store" profile/README.md` prints nothing.
 4. `grep -c "<img" profile/README.md` shows the logo plus the two store badges; every `<img>` has a non-empty `alt`.
 5. Link check, final status after redirects: `curl -sL -o /dev/null -w "%{http_code}\n"` on the Apple URL and the Google URL, both 200 (200 on 2026-12-05).
@@ -111,7 +111,7 @@ Before the PR, on the branch:
 After merge (the acceptance bar in the issue, "done when the live org page shows working store links and no coming-soon wording"):
 
 7. Logged out: open `https://github.com/Lumoxia` and confirm the badges render and the page has no "coming soon" wording; or `curl -sL https://github.com/Lumoxia | grep -ci "coming soon"` is 0.
-8. Raw files: `curl -sIL https://raw.githubusercontent.com/Lumoxia/.github/main/profile/badge-app-store.png` and the Google one both answer 200 with `content-type: image/png`.
+8. Raw files: `curl -sIL https://raw.githubusercontent.com/Lumoxia/.github/main/profile/badge-app-store-v2.png` and the Google one both answer 200 with `content-type: image/png`.
 9. Click both badges once on the live page.
 
 ## 8. Alternatives considered
@@ -136,7 +136,7 @@ This design touches exactly:
 | Line 10 only | Replaced by a blank line and two `<a><img></a>` lines. Lines 1-9, 11 and 12 are unchanged, and the header `<div align="center">` stays intact. |
 | Line 26 only | Blockquote replaced by the availability line. |
 
-Plus two new files: `profile/badge-app-store.png` and `profile/badge-google-play.png`. No other file is edited.
+Plus two new files: `profile/badge-app-store-v2.png` and `profile/badge-google-play-v2.png`. No other file is edited.
 
 Overlap check against the other two specs under `.kiro/specs/`:
 
@@ -153,3 +153,7 @@ Suggested merge order: #4 first (smallest, header only), then #5, then #6; any o
 2. Should the PNG rasterisation tool or script be committed? Recommended: no; record the source URL, fetch date and the "rendered at 4x" note in the PR description, as the requirements say.
 3. Do the badges and the Website badge need the same height? Recommended: no; different row, and the store badges are the call to action.
 4. Should `&nbsp;` be added between the badges up front? Recommended: only if the render check shows no visible gap.
+
+## Later change (badge files renamed)
+
+After merge, the badge PNGs were cropped and padded for alignment (PR #8: 527 x 192 and 614 x 202, rendered at height 48) and then renamed to `profile/badge-app-store-v2.png` and `profile/badge-google-play-v2.png`, because GitHub's raw image cache kept serving the old bytes under the old names. The sizes and heights quoted above describe the first implementation.
